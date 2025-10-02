@@ -1,0 +1,7 @@
+# Glug Config
+maxAmmo = 15
+range = 25
+damage = 2.399
+# --------------
+# 0.5s (20 ticks = 1s)
+cooldown = 10

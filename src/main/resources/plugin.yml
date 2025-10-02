@@ -1,0 +1,7 @@
+name: Glock19
+version: '3.0'
+main: mc.chips.dev.glock19.Glock19
+api-version: '1.8'
+authors: [ Chips ]
+description: Glock19 gun for bolt
+website: mineheaven.ir
